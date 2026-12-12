@@ -109,7 +109,7 @@ export const resume: Resume = {
       project: "AI Investment Committee",
       source: "Columbia IEOR E4011 · Team of 5 · Fall 2026",
       details:
-        "Built a multi-agent assistant that answers stock and portfolio questions with sourced numbers: an LLM routes each question to four specialist agents and words the answer, Python computes every number, and a fact checker drops any sentence citing a number absent from the run's tool log. Owned the lead analyst and LangGraph agent graph, the value analyst, and the SEC data layer. Stated 321 of 324 key numbers on a 60-question benchmark vs. 4 of 108 for a no-data chatbot.",
+        "Built a multi-agent assistant for stock and portfolio questions: an LLM routes each question to four specialist agents, Python computes every number, fixed rules settle disagreements, and a fact checker drops unsourced claims. Owned the agent graph, value analyst, and SEC data layer.",
       tools: ["Python", "LangGraph", "FastAPI"],
     },
     {

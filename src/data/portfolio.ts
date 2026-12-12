@@ -111,6 +111,26 @@ export const portfolio: Portfolio = {
   ],
   projects: [
     {
+      title: "AI Investment Committee",
+      description:
+        "A multi-agent assistant for plain-English questions about a stock, ETF, or portfolio. An LLM routes each question to four specialist agents and words the answer; Python computes every number, fixed rules settle disagreements between specialists, and a fact checker drops any sentence whose number isn't in the run's tool log. On a 60-question benchmark it stated 321 of 324 key numbers across three live runs; a chatbot with no data stated 4 of 108. Built with a team of five for Columbia's Agentic AI course.",
+      tags: ["Python", "LangGraph", "FastAPI", "OpenAI API"],
+      links: { github: "https://github.com/jaigt/team07-investment-committee" },
+      image: "/projects/investment-committee.webm",
+      imageAlt:
+        "The Investment Committee chat answering a question about AAPL on live data, with specialist findings, a vote table, and a verdict",
+    },
+    {
+      title: "longview",
+      description:
+        "A long-term investing research workspace for AI agents: plain files for holdings, a watchlist with fair values and trip levels, a decision journal, and research notes. A CLI does the arithmetic, fetches prices and SEC filings, and logs every number it fetched; a daily brief fails validation if it cites a number that isn't in that log. Ships as seven skills for Claude Code, Cowork, and Codex, with a hook that refuses any MCP tool that places trades.",
+      tags: ["Python", "Claude Code plugin", "Skills", "SEC EDGAR"],
+      links: { github: "https://github.com/jaigt/longview" },
+      image: "/projects/longview.webm",
+      imageAlt:
+        "longview's daily charts on a sample workspace: a trip ladder placing each name against its fair value and trip levels, then allocation against ceilings",
+    },
+    {
       title: "schwab-mcp",
       description:
         "An MCP server connecting a Charles Schwab portfolio to AI agents: 12 read-only tools for positions, balances, transactions, orders, quotes, price history, and fundamentals. Implements the Schwab OAuth flow with token-health monitoring and an account selector that resolves nicknames without ever exposing full account numbers.",

@@ -106,11 +106,25 @@ export const resume: Resume = {
   ],
   projects: [
     {
+      project: "AI Investment Committee",
+      source: "Columbia IEOR E4011 · Team of 5 · Fall 2026",
+      details:
+        "Built a multi-agent assistant that answers stock and portfolio questions with sourced numbers: an LLM routes each question to four specialist agents and words the answer, Python computes every number, and a fact checker drops any sentence citing a number absent from the run's tool log. Owned the lead analyst and LangGraph agent graph, the value analyst, and the SEC data layer. Stated 321 of 324 key numbers on a 60-question benchmark vs. 4 of 108 for a no-data chatbot.",
+      tools: ["Python", "LangGraph", "FastAPI"],
+    },
+    {
       project: "GenGuardX MCP Server",
       source: "Corridor Platforms · Summer 2026",
       details:
         "Built the Model Context Protocol (MCP) server that lets AI agents operate within Corridor's GenAI-governance platform: built tools to create prompts, entire pipelines, evaluations, and monitoring dashboards, accelerating AI application development and iteration within GenGuardX. Merged into production.",
       tools: ["Python", "MCP SDK v2", "FastAPI"],
+    },
+    {
+      project: "longview",
+      source: "Open Source",
+      details:
+        "Built a research workspace for long-term investing with AI agents: a CLI fetches prices and SEC filings, does the arithmetic, and logs every number, and a daily brief fails validation if it cites a number missing from that log. Packaged as a Claude Code plugin with 7 skills, plus Codex and Cowork installs.",
+      tools: ["Python", "Claude Code Plugins"],
     },
     {
       project: "schwab-mcp",
